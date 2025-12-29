@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Meeting Summarizer</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Meeting Summarizer</h1>
+        </header>
+
+        <div class="controls">
+            <button id="startBtn" class="primary-btn">Start Recording</button>
+            <button id="stopBtn" class="danger-btn" disabled>Stop & Analyze</button>
+        </div>
+
+        <div id="status" class="status-indicator">Ready</div>
+
+        <div id="results" class="results-container hidden">
+            <h2>Meeting Summary</h2>
+            <div id="summaryContent" class="summary-content"></div>
+
+            <h3>Action Items</h3>
+            <ul id="actionItems"></ul>
+
+            <button id="downloadBtn" class="secondary-btn">Download Report</button>
+        </div>
+    </div>
+    <script src="popup.js"></script>
+</body>
+
+</html>
